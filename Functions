@@ -1,0 +1,81 @@
+#Syntax
+def greet():
+    print("welcome to python functions!")
+    greet()
+
+#Passing parameters and arguments
+def greet_user(name):
+    print("hello,",name)
+    greet_user("Harsha")
+
+#Positional arguments
+def add(a,b):
+    print("the sum is ",a+b)
+    add(5,10)
+
+#Keyword arguments
+def introduce(name,age):
+    print(f"my name is {name} and i am {age} years old.")
+    introduce(age=18,name="Harsha")
+
+#default arguments
+def greet(name="Guest"):
+    print("hello ,", name)
+    greet()
+    greet("Harsha")
+
+#Return values
+def mul_numbers(a, b):
+    return a * b
+result = mul_numbers(5,10)
+print("the product is ", result)
+
+
+# Multiply two numbers, check even/odd, and print
+def mul_numbers(a, b):
+    result = a * b
+    print("The product is", result)
+    if result % 2 == 0:
+        print("The product is even.")
+    else:
+        print("The product is odd.")
+        mul_numbers(4, 5)
+
+# Function to return factorial of n
+def factorial(n):
+    if n < 0:
+        raise ValueError("Factorial is not defined for negative numbers.")
+    result = 1
+    for i in range(1, n + 1):
+        result *= i
+    return result
+
+# Example usage
+print("Factorial of 5 is", factorial(5))
+
+# Function to find the largest of three numbers
+def largest_of_three(a, b, c):
+    return max(a, b, c)
+
+# Example usage
+print("Largest of 10, 25, 15 is", largest_of_three(10, 25, 15))
+
+# Function to reverse a string
+def revers_string(s):
+    return s[::-1]
+# Example usage
+print("Reversed string of 'hello' is", revers_string("hello"))
+print("Number of vowels in 'Python' is", sum(1 for chat in "Python" if chat. lower() in 'aeiou'))
+
+# Function to count vowels in a string
+def count_vowels(S):
+    vowels = set('aeiouAEIOU')
+    return sum(1 for char in S if char in vowels)
+
+# Example usage
+print("Number of vowels in 'python programme is", count_vowels("python programme"))
+print("Number of vowels in 'hello world' is ", count_vowels("hello world"))
+print("Number of vowels in python is ", count_vowels("python"))
+print("Number of vowels in 'aeiou' is", count_vowels("aeiou"))
+print("Number of vowels in 'xyz' is", count_vowels("xyz"))
+
